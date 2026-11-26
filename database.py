@@ -2,7 +2,7 @@ from decouple import config
 from motor.motor_asyncio import AsyncIOMotorClient
 
 MONGODB_URL = config("MONGODB_URL", default="mongodb://localhost:27017", cast=str)
-DATABASE_NAME = config("DATABASE_NAME", default="adso_db", mdcast=str)
+DATABASE_NAME = config("DATABASE_NAME", default="adso_db", cast=str)
 
 client = AsyncIOMotorClient(MONGODB_URL)
 
