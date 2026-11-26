@@ -4,7 +4,7 @@
  */
 
 // URL Base del servidor Backend de la Actividad 5
-const API_URL = "https://api-adso-grupo-1-ph3t.onrender.com/docs";
+const API_URL = "https://api-adso-grupo-1-ph3t.onrender.com/tareas";
 
 // Elementos del DOM
 const formTarea = document.getElementById("form-tarea");
